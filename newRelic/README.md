@@ -51,6 +51,6 @@ Acceso al archivo: **[AdobeCommerceTemplate.json](./AdobeCommerceTemplate.json)*
 
 <br>
 
-<img src="/assets/newRelic.jpeg" alt="Vista Previa del Dashboard" width="80%">
+<img src="/assets/newRelic.png" alt="Vista Previa del Dashboard" width="80%">
 
 ---
